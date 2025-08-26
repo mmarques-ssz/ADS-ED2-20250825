@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\bin\Debug\projCoisasMVC.exe.config
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\bin\Debug\projCoisasMVC.exe
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\bin\Debug\projCoisasMVC.pdb
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\obj\Debug\projCoisasMVC.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\obj\Debug\projCoisasMVC.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\obj\Debug\projCoisasMVC.exe
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\obj\Debug\projCoisasMVC.pdb
+C:\Users\aluno\source\repos\projCoisasMVC\projCoisasMVC\obj\Debug\projCoisasMVC.csproj.SuggestedBindingRedirects.cache
